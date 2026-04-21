@@ -25,7 +25,7 @@ const Hero = () => {
             <br />
             Get the real results.
           </p>
-          <img src="src\assets\images\hero_testimonials.png" alt="" />
+          <img src="/images/hero_testimonials.png" alt="" />
         </div>
         <div className="right">
             {socialLinks.map((social)=>(
