@@ -236,7 +236,7 @@ nav .right button:hover i {
   font-size: 2rem;
 }
 .features .center {
-  background: url(./public/images/features_trainer_image.jpg);
+  background: url(/images/features_trainer_image.jpg);
   background-position: center;
   background-size: cover;
   display: flex;
@@ -396,7 +396,7 @@ nav .right button:hover i {
   color: var(--primary-color);
 }
 .services .center {
-  background: url(./public/images/services_female_tennis_player.jpg);
+  background: url(/images/services_female_tennis_player.jpg);
   background-position: center;
   background-size: cover;
   padding: 20px;
@@ -442,7 +442,7 @@ nav .right button:hover i {
 }
 .services .right .top {
   height: 60%;
-  background: url(./public/images/services_tennis_balls.jpg);
+  background: url(/images/services_tennis_balls.jpg);
   background-size: cover;
   padding: 20px;
   display: flex;
